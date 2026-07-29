@@ -1,15 +1,14 @@
-import React from "react";
+import { Link } from "react-router-dom";
 
 export default function Hero({ heroTitle, enquiryButtonText }) {
   return (
     <section
-      id="home"
       className="relative h-screen bg-cover bg-center flex items-center"
       style={{
         backgroundImage: "url('/images/hero.jpg')",
       }}
     >
-      {/* Overlay */}
+      {/* Dark Overlay */}
       <div className="absolute inset-0 bg-black/60"></div>
 
       {/* Content */}
@@ -29,21 +28,21 @@ export default function Hero({ heroTitle, enquiryButtonText }) {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            {/* CTA Button */}
-            <a
-              href="#enquiry"
+            {/* Book Now Button */}
+            <Link
+              to="/enquiry"
               className="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-full text-lg font-semibold transition duration-300"
             >
               {enquiryButtonText}
-            </a>
+            </Link>
 
-            {/* Secondary Button */}
-            <a
-              href="#packages"
+            {/* Explore Packages */}
+            <Link
+              to="/packages"
               className="border-2 border-white hover:bg-white hover:text-black text-white px-8 py-4 rounded-full text-lg font-semibold transition duration-300"
             >
               Explore Packages
-            </a>
+            </Link>
           </div>
         </div>
       </div>
